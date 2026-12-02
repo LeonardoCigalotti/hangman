@@ -6,7 +6,7 @@ A hangman game built with React + TypeScript, with a clean, modern and responsiv
 
 # Preview
 
-![Hangman](./public/preview.png)
+![Hangman](./public/preview.jpg)
 
 # Features
 
