@@ -2,16 +2,37 @@
   "1": [
     "apple", "bird", "cake", "door", "egg", "fish", "gold", "hand", "ice", "jump",
     "king", "lamp", "milk", "nose", "open", "pink", "quiz", "rain", "star", "tree",
-    "unit", "vest", "wind", "yard", "zero", "blue", "cold", "dark", "fast", "game"
+    "unit", "vest", "wind", "yard", "zero", "blue", "cold", "dark", "fast", "game",
+    "ball", "book", "cat", "dog", "cow", "pig", "fox", "owl", "bee", "ant",
+    "sun", "moon", "sea", "sky", "snow", "fire", "rock", "sand", "leaf", "rose",
+    "bread", "rice", "soup", "tea", "jam", "corn", "pear", "plum", "lime", "nut",
+    "boat", "car", "bus", "bike", "ship", "kite", "drum", "bell", "ring", "hat",
+    "shoe", "sock", "coat", "bed", "cup", "box", "key", "pen", "map", "bag",
+    "frog", "duck", "goat", "lion", "bear", "wolf", "deer", "crab", "seal", "swan",
+    "hero", "song", "gift", "home", "life", "time", "word", "city", "road", "farm"
   ],
   "2": [
     "around", "bridge", "camera", "dinner", "energy", "forest", "garden", "hammer", "island", "jungle",
     "knight", "letter", "market", "number", "orange", "planet", "quartz", "rocket", "silver", "ticket",
-    "unique", "valley", "window", "yellow", "zipper", "action", "bottle", "coffee", "dreams", "expert"
+    "unique", "valley", "window", "yellow", "zipper", "action", "bottle", "coffee", "dreams", "expert",
+    "monkey", "rabbit", "turtle", "parrot", "spider", "dolphin", "penguin", "giraffe", "chicken", "octopus",
+    "banana", "cherry", "lemonade", "pancake", "cookie", "carrot", "potato", "tomato", "popcorn", "sandwich",
+    "pillow", "blanket", "mirror", "scissors", "kitchen", "bedroom", "ladder", "candle", "basket", "pocket",
+    "mountain", "desert", "ocean", "thunder", "volcano", "rainbow", "comet", "galaxy", "meadow", "harbor",
+    "bicycle", "airplane", "subway", "highway", "castle", "palace", "church", "library", "theater", "stadium",
+    "teacher", "doctor", "farmer", "pilot", "singer", "painter", "dentist", "soldier", "baker", "sailor",
+    "music", "soccer", "tennis", "puzzle", "picnic", "holiday", "journey", "secret", "treasure", "victory"
   ],
   "3": [
-    "adventure", "beautiful", "challenge", "different", "education", "frequency", "gathering", "happiness", "invisible", "journalist",
-    "knowledge", "labyrinth", "mountain", "nightmare", "orchestra", "philosophy", "questions", "reflection", "structure", "technology",
-    "umbrella", "vegetable", "wilderness", "xenophon", "yesterday", "zodiacal", "background", "celebration", "everything", "government"
+    "adventure", "basketball", "butterfly", "chocolate", "dinosaur", "elephant", "fireworks", "grasshopper", "helicopter", "imagination",
+    "jellyfish", "kangaroo", "lighthouse", "microscope", "notebook", "orchestra", "porcupine", "quarantine", "rhinoceros", "strawberry",
+    "telescope", "umbrella", "vegetable", "waterfall", "xylophone", "zookeeper", "alligator", "crocodile", "hippopotamus", "chameleon",
+    "computer", "keyboard", "calculator", "thermometer", "refrigerator", "microwave", "television", "headphones", "smartphone", "projector",
+    "astronaut", "engineer", "scientist", "journalist", "photographer", "archaeologist", "veterinarian", "carpenter", "electrician", "musician",
+    "earthquake", "hurricane", "thunderstorm", "constellation", "atmosphere", "temperature", "environment", "geography", "mathematics", "chemistry",
+    "university", "laboratory", "restaurant", "supermarket", "apartment", "skyscraper", "playground", "aquarium", "observatory", "neighborhood",
+    "friendship", "happiness", "curiosity", "creativity", "generosity", "responsibility", "knowledge", "celebration", "opportunity", "independence",
+    "blueberry", "pineapple", "watermelon", "cauliflower", "spaghetti", "hamburger", "marshmallow", "cinnamon", "avocado", "broccoli",
+    "mysterious", "incredible", "wonderful", "beautiful", "dangerous", "invisible", "magnificent", "spectacular", "extraordinary", "unbelievable"
   ]
 }

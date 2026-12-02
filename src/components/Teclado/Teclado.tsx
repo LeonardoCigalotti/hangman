@@ -1,24 +1,31 @@
 import "./Teclado.css"
 
 type Props = {
-  verificarLetra: (letra: string) => boolean;
+  statusLetra: (letra: string) => 'certa' | 'errada' | undefined;
   jogar: (letra: string) => void;
 };
 
-export function Teclado({ verificarLetra, jogar }: Props) {
-  const letras = "abcdefghijklmnopqrstuvwxyz".split("");
+const LINHAS = ["qwertyuiop", "asdfghjkl", "zxcvbnm"];
 
+export function Teclado({ statusLetra, jogar }: Props) {
   return (
     <div className="teclado">
-      {letras.map((letra) => (
-        <button
-          key={letra}
-          className="teclado-botao"
-          disabled={verificarLetra(letra)}
-          onClick={() => jogar(letra)}
-        >
-          {letra}
-        </button>
+      {LINHAS.map((linha) => (
+        <div key={linha} className="teclado-linha">
+          {linha.split("").map((letra) => {
+            const status = statusLetra(letra);
+            return (
+              <button
+                key={letra}
+                className={`tecla ${status ?? ''}`}
+                disabled={!!status}
+                onClick={() => jogar(letra)}
+              >
+                {letra}
+              </button>
+            );
+          })}
+        </div>
       ))}
     </div>
   );

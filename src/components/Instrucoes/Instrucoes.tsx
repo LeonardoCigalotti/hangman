@@ -13,61 +13,41 @@ export default function Instrucoes({
   const descricao = {
     en: (
       <>
-        <p><b>1. Select the desired difficulty level before starting.</b></p>
+        <p><b>1. Choose difficulty and lives</b></p>
+        <p>Easy has short words, Hard has long ones. Pick how many lives (mistakes) you get: 3, 6, 8 or 10.</p>
 
         <p><b>2. Observe the hidden word</b></p>
-        <p>The word will be displayed with hidden letters (e.g. _ _ _ _ _).</p>
+        <p>The word is shown with hidden letters (e.g. _ _ _ _ _).</p>
 
-        <p><b>3. Use the virtual keyboard</b></p>
-        <p>
-          Click the available letters on the on-screen keyboard.<br/>
-          The computer's physical keyboard does not work in the game.
-        </p>
+        <p><b>3. Guess letters</b></p>
+        <p>Click the on-screen keyboard or type on your computer's keyboard. Accents don't matter: typing "a" also reveals "á" and "ã".</p>
 
-        <p><b>4. Guess the letters</b></p>
-        <p>
-          If the letter exists in the word, it will be revealed in the correct positions.<br/>
-          You can guess multiple letters in a single attempt.
-        </p>
+        <p><b>4. Hits and mistakes</b></p>
+        <p>Correct letters turn green and appear in every position. Wrong letters turn red, cost one life and add a part to the hangman.</p>
 
-        <p><b>5. Be careful with mistakes</b></p>
-        <p>
-          If the letter does not exist in the word, a part of the hangman drawing will appear automatically.<br/>
-          Each mistake brings you closer to defeat.<br/>
-          You have a total of 6 attempts.
-        </p>
-
-        <p><b>6. Win and lose conditions</b></p>
-        <p>
-          ✅ Win: reveal all the letters before the drawing is completed.<br/>
-          ❌ Lose: the hangman drawing is completed before you guess the word.
-        </p>
+        <p><b>5. Win or lose</b></p>
+        <p>✅ Win: reveal every letter before your lives run out.<br/>
+        ❌ Lose: you run out of lives. Press Enter or "Play again" for a new word.</p>
       </>
     ),
 
     pt: (
       <>
-        <p><b>1. Antes de iniciar, selecione o nível de dificuldade desejado.</b></p>
-        
+        <p><b>1. Escolha dificuldade e vidas</b></p>
+        <p>Fácil tem palavras curtas, Difícil tem palavras longas. Escolha quantas vidas (erros) você terá: 3, 6, 8 ou 10.</p>
+
         <p><b>2. Observe a palavra oculta</b></p>
-        <p>A palavra será exibida com letras escondidas (ex: _ _ _ _ _).</p>
+        <p>A palavra aparece com as letras escondidas (ex: _ _ _ _ _).</p>
 
-        <p><b>3. Use o teclado virtual</b></p>
-        <p>Clique nas letras disponíveis no teclado exibido na tela. <br/>
-        O teclado físico do computador não funciona no jogo.</p>
+        <p><b>3. Chute letras</b></p>
+        <p>Clique no teclado da tela ou digite no teclado do computador. Acentos não importam: digitar "a" também revela "á" e "ã".</p>
 
-        <p><b>4. Acerte as letras </b></p>
-        <p>Se a letra existir na palavra, ela será revelada nas posições corretas.<br/>
-        Você pode acertar várias letras com uma única tentativa.</p>
+        <p><b>4. Acertos e erros</b></p>
+        <p>Letras certas ficam verdes e aparecem em todas as posições. Letras erradas ficam vermelhas, custam uma vida e desenham uma parte do boneco.</p>
 
-        <p><b>5. Erre com cuidado</b></p>
-        <p>Se a letra não existir na palavra, uma parte do desenho da forca será exibida automaticamente.<br/>
-        Cada erro aproxima você da derrota.<br/>
-        Você tem no total 6 tentativas.</p>
-
-        <p><b>6. Condições de vitória e derrota</b></p>
-        <p>✅ Vitória: descubra todas as letras antes do desenho completar.<br/>
-        ❌ Derrota: o desenho da forca é completado antes de você acertar a palavra.</p>
+        <p><b>5. Vitória ou derrota</b></p>
+        <p>✅ Vitória: descubra todas as letras antes das vidas acabarem.<br/>
+        ❌ Derrota: suas vidas acabam. Aperte Enter ou "Jogar de novo" para outra palavra.</p>
       </>
     )
   };
@@ -82,7 +62,7 @@ export default function Instrucoes({
         </div>
 
         <div className="modal-actions">
-          <button onClick={onClose}>{currentLanguage === 'en' ? 'Close' : 'Fechar'}</button>
+          <button className="btn btn-primario" onClick={onClose}>{currentLanguage === 'en' ? 'Close' : 'Fechar'}</button>
         </div>
       </div>
     </div>

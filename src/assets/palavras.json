@@ -1,17 +1,38 @@
 {
   "1": [
-    "casa", "bola", "gato", "dado", "fogo", "gelo", "ilha", "jogo", "leao", "maça",
+    "casa", "bola", "gato", "dado", "fogo", "gelo", "ilha", "jogo", "leão", "maçã",
     "neve", "ovo", "pato", "rosa", "sol", "trem", "urso", "vaca", "zebra", "bolo",
-    "copo", "faca", "mala", "nada", "pote", "suco", "tela", "uva", "vida", "luva"
+    "copo", "faca", "mala", "nada", "pote", "suco", "tela", "uva", "vida", "luva",
+    "mesa", "lua", "mar", "céu", "pão", "rato", "sapo", "lobo", "boi", "rei",
+    "cama", "dedo", "olho", "pé", "mão", "boca", "nariz", "fada", "doce", "sal",
+    "chá", "café", "arroz", "feijão", "leite", "mel", "ninho", "pena", "flor", "folha",
+    "árvore", "rio", "lago", "praia", "areia", "barco", "carro", "moto", "ônibus", "avião",
+    "livro", "lápis", "papel", "caixa", "porta", "chave", "anel", "colar", "sino", "bota",
+    "rede", "vela", "lenço", "touca", "saia", "meia", "pipa", "peão", "pião", "dama",
+    "tatu", "foca", "galo", "pombo", "peixe", "polvo", "cobra", "tigre", "ganso", "coala"
   ],
   "2": [
-    "abacate", "banana", "caneta", "destino", "escola", "fruta", "guitarra", "hotel", "janela", "limao",
+    "abacate", "banana", "caneta", "destino", "escola", "fruta", "guitarra", "hotel", "janela", "limão",
     "mochila", "nuvem", "origem", "parque", "queijo", "roupa", "sapato", "tijolo", "universo", "viagem",
-    "xadrez", "almoço", "brincar", "cidade", "dinheiro", "escada", "festa", "ganhar", "historia", "jardim"
+    "xadrez", "almoço", "brincar", "cidade", "dinheiro", "escada", "festa", "ganhar", "história", "jardim",
+    "abelha", "baleia", "cavalo", "coelho", "galinha", "girafa", "macaco", "pinguim", "tartaruga", "tubarão",
+    "morango", "laranja", "melancia", "abacaxi", "cenoura", "batata", "tomate", "pepino", "biscoito", "pipoca",
+    "cadeira", "armário", "travesseiro", "cobertor", "espelho", "tesoura", "panela", "geladeira", "fogão", "torneira",
+    "montanha", "floresta", "deserto", "cachorro", "estrela", "planeta", "cometa", "vulcão", "oceano", "trovão",
+    "bicicleta", "caminhão", "estrada", "ponte", "castelo", "palácio", "igreja", "mercado", "farmácia", "hospital",
+    "professor", "médico", "bombeiro", "padeiro", "pintor", "cantor", "dentista", "piloto", "soldado", "palhaço",
+    "música", "teatro", "cinema", "futebol", "corrida", "natação", "desenho", "pintura", "brinquedo", "presente"
   ],
   "3": [
-    "amigo", "basquete", "cachoeira", "diamante", "elefante", "foguete", "girassol", "helicoptero", "inteligente", "jacare",
-    "labirinto", "mariposa", "nascimento", "orquestra", "paralelepipedo", "quarentena", "relampago", "sustentavel", "televisao", "ultravioleta",
-    "velocidade", "whisky", "xilofone", "yoga", "zoologico", "arquitetura", "beneficio", "consciencia", "desenvolvimento", "espectador"
+    "amigo", "basquete", "cachoeira", "diamante", "elefante", "foguete", "girassol", "helicóptero", "inteligente", "jacaré",
+    "labirinto", "mariposa", "nascimento", "orquestra", "paralelepípedo", "quarentena", "relâmpago", "sustentável", "televisão", "ultravioleta",
+    "velocidade", "xilofone", "zoológico", "arquitetura", "benefício", "consciência", "desenvolvimento", "espectador", "hipopótamo", "rinoceronte",
+    "ornitorrinco", "crocodilo", "borboleta", "camaleão", "dinossauro", "tamanduá", "porco-espinho", "beija-flor", "joaninha", "escorpião",
+    "computador", "impressora", "microfone", "calculadora", "termômetro", "telescópio", "microscópio", "ventilador", "liquidificador", "aspirador",
+    "astronauta", "engenheiro", "veterinário", "fotógrafo", "arqueólogo", "cientista", "jornalista", "carpinteiro", "eletricista", "cozinheiro",
+    "arco-íris", "tempestade", "terremoto", "furacão", "primavera", "constelação", "galáxia", "atmosfera", "geografia", "matemática",
+    "biblioteca", "universidade", "laboratório", "aeroporto", "restaurante", "supermercado", "apartamento", "condomínio", "estacionamento", "rodoviária",
+    "aventura", "felicidade", "curiosidade", "imaginação", "criatividade", "amizade", "generosidade", "responsabilidade", "liberdade", "esperança",
+    "chocolate", "brigadeiro", "macarronada", "feijoada", "hambúrguer", "sanduíche", "abacaxizeiro", "jabuticaba", "maracujá", "framboesa"
   ]
 }

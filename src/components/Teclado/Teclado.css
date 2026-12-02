@@ -1,21 +1,64 @@
 .teclado {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  width: 90%;
-  margin-top: 10px;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
 }
 
-.teclado-botao {
-  margin: 10px;
+.teclado-linha {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.tecla {
+  flex: 0 1 46px;
+  height: 52px;
+  padding: 0;
+  border: 3px solid var(--linha);
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: 700;
   text-transform: uppercase;
-  font-size: 20px;
+  background: var(--tecla-bg);
+  color: var(--texto);
+  box-shadow: 0 4px 0 var(--linha);
+  transition: transform 0.08s, box-shadow 0.08s, background 0.15s;
+}
+
+.tecla:hover {
+  background: var(--tecla-hover);
+}
+
+.tecla:active,
+.tecla.certa,
+.tecla.errada {
+  transform: translateY(4px);
+  box-shadow: none;
+}
+
+.tecla.certa {
+  background: var(--sucesso);
+  color: #fff;
+}
+
+.tecla.errada {
+  background: var(--erro);
+  color: #fff;
+  opacity: 0.5;
 }
 
 @media (max-width: 600px) {
-  .teclado-botao {
-    width: 35px;
-    height: 35px;
-    font-size: 12px;
+  .teclado-linha {
+    gap: 4px;
+  }
+
+  .tecla {
+    height: 46px;
+    font-size: 17px;
+    border-width: 2px;
+    border-radius: 9px;
   }
 }

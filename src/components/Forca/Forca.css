@@ -1,9 +1,106 @@
-.forca img {
-    height: 200px;
+.forca svg {
+  height: 220px;
+  width: auto;
+  display: block;
+  overflow: visible;
+}
+
+.forca .grama {
+  fill: var(--grama);
+  stroke: var(--linha);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+.forca .estrutura line {
+  stroke-linecap: round;
+}
+
+.forca .contorno {
+  stroke: var(--linha);
+  stroke-width: 15;
+}
+
+.forca .tabua {
+  stroke: var(--madeira);
+  stroke-width: 9;
+}
+
+.forca .corda {
+  stroke: var(--corda);
+  stroke-width: 5;
+}
+
+.forca .boneco {
+  fill: none;
+  stroke: var(--linha);
+  stroke-width: 7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+body.dark .forca .boneco {
+  stroke: var(--texto);
+}
+
+.forca .boneco .cabeca {
+  fill: #fff;
+}
+
+.forca .parte {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: desenhar 0.4s ease-out forwards;
+}
+
+.forca .rosto {
+  stroke: var(--linha);
+  stroke-width: 3;
+  animation: aparecer 0.3s 0.3s both;
+}
+
+.forca .rosto .olho {
+  fill: var(--linha);
+  stroke: none;
+}
+
+.forca .boneco.morto .cabeca {
+  fill: #ffb3b5;
+}
+
+.forca .boneco.feliz .cabeca {
+  fill: #b8f5c9;
+}
+
+.forca.balanca .boneco {
+  transform-origin: 130px 20px;
+  animation: balancar 2.4s ease-in-out infinite;
+}
+
+@keyframes desenhar {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes aparecer {
+  from { opacity: 0; }
+}
+
+@keyframes balancar {
+  0%, 100% { transform: rotate(5deg); }
+  50% { transform: rotate(-5deg); }
 }
 
 @media (max-width: 600px) {
-    .forca img {
-        height: 130px;
-    }
+  .forca svg {
+    height: 160px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .forca .parte,
+  .forca .rosto,
+  .forca.balanca .boneco {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
 }

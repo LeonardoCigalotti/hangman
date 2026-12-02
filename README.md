@@ -1,36 +1,49 @@
-# Jogo da Forca
+# Hangman
 
-um jogo da forca desenvolvido em React + Typescript, com interface simples e responsiva
+A hangman game built with React + TypeScript, with a clean, modern and responsive interface.
+
+**Play it:** https://leonardocigalotti.github.io/hangman/
 
 # Preview
 
-![Jogo da Forca](./public/preview.png)
+![Hangman](./public/preview.png)
 
-# Funcionalidades
+# Features
 
-- Escolha aleatória de palavras
-- Sistema de tentativas limitadas
-- Feedback visual de acertos e erros
-- Modo em inglês e português
-- Modo escuro e claro
+- Random word selection
+- Choose the difficulty (easy, medium, hard) and the number of lives (3, 6, 8 or 10)
+- Play by clicking the on-screen keyboard or typing on your computer's keyboard
+- 300 words per language
+- Animated hangman drawing and visual feedback for hits and misses
+- English and Portuguese
+- Light and dark mode
 
-# Tecnologia
+# Tech
 
 - React
-- Typescript
+- TypeScript
 - CSS
+- Vite
 
-# Como executar
+# Running locally
 
 ```bash
-# Clone o repositório
+# Clone the repository
 git clone https://github.com/LeonardoCigalotti/hangman.git
 
-# Acesse a pasta
+# Go to the folder
 cd hangman
 
-# Instale as dependências
+# Install dependencies
 npm install
 
-# Rode o projeto
+# Start the dev server
 npm run dev
+```
+
+# Deploy
+
+```bash
+# Build and publish to GitHub Pages (gh-pages branch)
+npm run deploy
+```

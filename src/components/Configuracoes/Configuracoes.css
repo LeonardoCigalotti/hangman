@@ -1,101 +1,65 @@
-/* Modal */
-
 .modal {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.5);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 1000;
-  }
-
-.modal-content {
-    background: var(--color-background);
-    padding: 20px;
-    border-radius: 10px;
-    width: 300px;
-    text-align: center;
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 14, 50, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  z-index: 1000;
 }
 
-.modal-content h2{
-    color: var(--color-text-dark);
+.modal-content {
+  background: var(--card);
+  color: var(--texto);
+  border: 4px solid var(--linha);
+  box-shadow: 0 10px 0 var(--linha);
+  padding: 24px;
+  border-radius: 22px;
+  width: 100%;
+  max-width: 340px;
+  text-align: center;
+  animation: pular 0.3s cubic-bezier(0.3, 1.6, 0.5, 1);
 }
 
 .modal-actions {
-    margin-top: 20px;
-}
-
-.modal-actions button {
-    margin: 0 10px;
-    padding: 5px 10px;
-    cursor: pointer;
+  margin-top: 20px;
 }
 
 .modal-infos {
-    display: flex;
-    flex-direction: column;
-}
-
-/* select */
-.language-select-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 20px;
-}
-
-.language-label {
-  font-size: 16px;
-  margin-bottom: 8px;
-  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  margin-top: 16px;
 }
 
 .styled-select {
-  background-color: #fff;
-  border: 2px solid #007bff;
-  border-radius: 8px; 
-  padding: 10px 15px;
-  font-size: 16px;
+  background: var(--tecla-bg);
+  color: var(--texto);
+  border: 3px solid var(--linha);
+  border-radius: 12px;
+  box-shadow: 0 4px 0 var(--linha);
+  padding: 10px 14px;
+  font: inherit;
   cursor: pointer;
-  outline: none;
-  transition: all 0.3s ease;
-  margin-top: 15px;
-  color: #333;
 }
 
 .styled-select:hover {
-  border-color: #0056b3; 
+  background: var(--tecla-hover);
 }
 
-.styled-select:focus {
-  border-color: #0056b3;
-  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); 
-}
 
-.styled-select option {
-  padding: 10px; 
-  color: #333; 
-  background-color: #fff; 
-}
-
-.styled-select option:hover {
-  background-color: #f0f0f0; 
-}
-
-/* Toggle */
 .toggle-container {
+  font-weight: 600;
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-top: 15px;
+  gap: 12px;
   cursor: pointer;
 }
 
 .toggle-container input {
+  position: absolute;
   opacity: 0;
   width: 0;
   height: 0;
@@ -103,33 +67,31 @@
 
 .toggle-container .slider {
   position: relative;
-  width: 60px;
-  height: 34px;
-  background-color: #ccc;
-  transition: .4s;
-  border-radius: 34px;
+  flex: none;
+  width: 52px;
+  height: 30px;
+  background: var(--tecla-bg);
+  border: 3px solid var(--linha);
+  transition: 0.3s;
+  border-radius: 30px;
 }
 
 .toggle-container .slider:before {
   content: "";
   position: absolute;
-  height: 26px;
-  width: 26px;
-  left: 4px;
-  bottom: 4px;
-  background-color: white;
-  transition: .4s;
+  height: 22px;
+  width: 22px;
+  left: 1px;
+  bottom: 1px;
+  background: var(--linha);
+  transition: 0.3s;
   border-radius: 50%;
 }
 
 .toggle-container input:checked + .slider {
-  background-color: #2196F3;
+  background: var(--sucesso);
 }
 
 .toggle-container input:checked + .slider:before {
-  transform: translateX(26px);
-}
-
-.toggle-text {
-  font-size: 14px;
+  transform: translateX(20px);
 }

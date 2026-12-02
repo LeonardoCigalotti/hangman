@@ -2,26 +2,57 @@
   text-transform: uppercase;
   display: flex;
   flex-direction: column;
-  text-align: center;
   align-items: center;
 }
 
 .palavra-letras {
   display: flex;
-  flex-direction: row;
-  margin-bottom: 20px;
-  justify-content: center; 
+  justify-content: center;
   flex-wrap: wrap;
+  gap: 6px;
 }
 
 .palavra-letra {
-  height: 40px;
+  height: 50px;
   width: 40px;
-  margin: 0 5px;
-  font-size: 23px;
-  border-bottom: 1px solid var(--color-text);
+  font-size: 28px;
+  font-weight: 700;
+  border: 3px solid var(--linha);
+  border-radius: 10px;
+  background: var(--tecla-bg);
+  box-shadow: 0 4px 0 var(--linha);
   display: flex;
   justify-content: center;
   align-items: center;
-  text-align: center;
+}
+
+.palavra-letra.revelada {
+  background: var(--amarelo);
+  color: #2b2440;
+  animation: pop 0.3s cubic-bezier(0.3, 1.8, 0.5, 1);
+}
+
+.palavra-letra.faltou {
+  background: var(--erro);
+  color: #fff;
+}
+
+@keyframes pop {
+  from { transform: scale(0.4) rotate(-10deg); }
+  to { transform: none; }
+}
+
+@media (max-width: 600px) {
+  .palavra-letras {
+    gap: 4px;
+  }
+
+  .palavra-letra {
+    height: 40px;
+    width: 28px;
+    font-size: 20px;
+    border-width: 2px;
+    border-radius: 7px;
+    box-shadow: 0 3px 0 var(--linha);
+  }
 }

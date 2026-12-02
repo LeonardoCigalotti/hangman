@@ -50,7 +50,7 @@ export default function Configuracoes({
         </div>
 
         <div className="modal-actions">
-          <button onClick={emitLanguage}>{selectedLanguage === 'en' ? 'Close' : 'Fechar'}</button>
+          <button className="btn btn-primario" onClick={emitLanguage}>{selectedLanguage === 'en' ? 'Close' : 'Fechar'}</button>
         </div>
       </div>
     </div>

@@ -3,19 +3,23 @@ import "./Final.css"
 type Props = {
   resultado: string;
   language?: string;
+  onJogarNovamente: () => void;
 };
 
-export function Final({ resultado, language }: Props) {
+export function Final({ resultado, language, onJogarNovamente }: Props) {
+  const en = language === "en";
   const texto =
     resultado === "ganhador"
-      ? language === "en" ? "You WON!!" : "Você Venceu!!"
-      : language === "en" ? "You lose, try again" : "Você Perdeu, tente novamente";
+      ? en ? "You won!" : "Você venceu!"
+      : en ? "You lost, try again" : "Você perdeu, tente novamente";
 
   return (
     <div className="final">
-      <div className={`final-texto ${resultado}`}>
-        {texto}!
-      </div>
+      <div className={`final-texto ${resultado}`}>{texto}</div>
+      <button className="btn btn-primario" onClick={onJogarNovamente}>
+        {en ? "Play again" : "Jogar de novo"}
+      </button>
+      <small className="dica">{en ? "or press Enter" : "ou aperte Enter"}</small>
     </div>
   );
 }
